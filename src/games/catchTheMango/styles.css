@@ -1,0 +1,48 @@
+
+
+
+  .App {
+    text-align: center;
+    background: #fdcb6e;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 460px;
+  }
+  
+  h2 {
+    color: #d35400;
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  
+  canvas {
+    border: 3px solid #2d3436;
+    border-radius: 10px;
+    background: #313131;
+    margin-top: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  }
+  
+  .btn {
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #e17055;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+  }
+  
+  .btn:hover {
+    background: #d35400;
+  }
+  
+  h3 {
+    color: #2d3436;
+    font-size: 22px;
+    margin-top: 15px;
+  }
+  
